@@ -1,0 +1,19 @@
+# Disable directory listing.
+Options -Indexes
+
+# Enable URL rewriting.
+RewriteEngine On
+RewriteBase /securecart/public/
+
+# Allow existing files and directories.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Send all other requests through the front controller.
+RewriteRule ^ index.php [QSA,L]
+
+# Prevent access to hidden files.
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>

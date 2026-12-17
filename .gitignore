@@ -1,0 +1,35 @@
+# Environment files and private credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Private application logs
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# User-uploaded files
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary and debug files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Test and cache files
+.phpunit.cache/
+.phpunit.result.cache

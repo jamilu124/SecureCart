@@ -1,0 +1,11 @@
+# SecureCart private application boundary.
+
+Options -Indexes
+
+RewriteEngine On
+
+# Allow requests to enter the public directory.
+RewriteRule ^public(?:/|$) - [L]
+
+# Deny direct web access to all other project files and folders.
+RewriteRule ^ - [F,L]
