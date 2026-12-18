@@ -191,11 +191,11 @@ Screenshots will be added here to demonstrate the application's interface and fu
 
 | Customer Storefront | Shopping Cart |
 |---|---|
-![SecureCart Storefront](screenshots/storefront.png) | Screenshot coming soon |
+![SecureCart Storefront](screenshots/storefront.png) | ![SecureCart Shopping Cart](screenshots/shopping-cart.png) |
 
 | Checkout | Administrator Dashboard |
 |---|---|
-| Screenshot coming soon | ![SecureCart Admin Dashboard](screenshots/admin-dashboard.png) |
+| ![SecureCart Checkout](screenshots/checkout.png) | ![SecureCart Admin Dashboard](screenshots/admin-dashboard.png) |
 
 ---
 
