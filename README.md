@@ -187,16 +187,15 @@ These measures demonstrate the importance of building applications that consider
 
 ## Project Screenshots
 
-Screenshots will be added here to demonstrate the application's interface and functionality.
+These screenshots demonstrate the application's interface and functionality.
 
 | Customer Storefront | Shopping Cart |
 |---|---|
-![SecureCart Storefront](screenshots/storefront.png) | ![SecureCart Shopping Cart](screenshots/shopping-cart.png) |
+| ![SecureCart Storefront](./storefront.png) | ![SecureCart Shopping Cart](./shopping-cart.png) |
 
 | Checkout | Administrator Dashboard |
 |---|---|
-| ![SecureCart Checkout](screenshots/checkout.png) | ![SecureCart Admin Dashboard](screenshots/admin-dashboard.png) |
-
+| ![SecureCart Checkout](./checkout.png) | ![SecureCart Admin Dashboard](./admin-dashboard.png) |
 ---
 
 ## Current Project Status
